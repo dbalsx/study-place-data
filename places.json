@@ -1,78 +1,91 @@
 [
   {
     "id": 1,
+    "campus": 2,
     "name": "중앙도서관",
     "description": "위치: 제2캠퍼스 중앙도서관 1~6층\n취식: 불가 (5층 ‘휴’에서만 가능)\n콘센트: 있음\n타이핑: 층마다 다름",
     "imageUrl": "https://raw.githubusercontent.com/dbalsx/study-place-data/refs/heads/main/library.jpeg"
   },
   {
     "id": 2,
+    "campus": 1,
     "name": "행정관 다목적홀",
     "description": "위치: 제1캠퍼스 행정관 2층\n취식: 가능\n콘센트: 있음\n타이핑: 가능",
     "imageUrl": "https://raw.githubusercontent.com/dbalsx/study-place-data/refs/heads/main/multipurpose_hall.jpeg"
   },
   {
     "id": 3,
+    "campus": 1,
     "name": "정순옥 라운지",
     "description": "위치: 제1캠퍼스 명신관 2층\n취식: 불가\n콘센트: 없음\n타이핑: 가능",
     "imageUrl": "https://raw.githubusercontent.com/dbalsx/study-place-data/refs/heads/main/chungsoonock_lounge.png"
   },
   {
     "id": 7,
+    "campus": 1,
     "name": "순헌관 1층 라운지",
     "description": "위치: 제1캠퍼스 순헌관 1층\n취식: 불가\n콘센트: 없음\n타이핑: 가능",
     "imageUrl": "https://raw.githubusercontent.com/dbalsx/study-place-data/refs/heads/main/sonhyun_lobby.png"
   },
   {
     "id": 4,
+    "campus": 1,
     "name": "학과 실습실(인공지능공학부)",
     "description": "위치: 제1캠퍼스 명신관 5층 501호, 503호\n취식: 불가\n콘센트: 있음\n타이핑: 가능",
     "imageUrl": "https://raw.githubusercontent.com/dbalsx/study-place-data/refs/heads/main/practice_room.png"
   },
   {
     "id": 5,
+    "campus": 1,
     "name": "명신관 코딩라운지",
     "description": "위치: 제1캠퍼스 명신관 1층 107호\n취식: 불가\n콘센트: 있음\n타이핑: 가능",
     "imageUrl": "https://raw.githubusercontent.com/dbalsx/study-place-data/refs/heads/main/coding_lounge.png"
   },
   {
     "id": 6,
+    "campus": 2,
     "name": "프라임관 정영자홀",
     "description": "위치: 제2캠퍼스 프라임관 지하 1층\n취식: 가능\n콘센트: 없음\n타이핑: 가능",
     "imageUrl": "https://raw.githubusercontent.com/dbalsx/study-place-data/refs/heads/main/prime_lobby.jpeg"
   },
   {
     "id": 8,
+    "campus": 2,
     "name": "프라임관 로비",
     "description": "위치: 제2캠퍼스 프라임관 지하 1층\n취식: 가능\n콘센트: 없음\n타이핑: 가능",
     "imageUrl": "https://raw.githubusercontent.com/dbalsx/study-place-data/refs/heads/main/prime_b1_lobby.jpg"
   },
   {
     "id": 9,
+    "campus": 1,
     "name": "새힘관 1층 로비",
     "description": "위치: 제1캠퍼스 새힘관 1층\n취식: 가능\n콘센트: 있음\n타이핑: 가능",
     "imageUrl": "https://raw.githubusercontent.com/dbalsx/study-place-data/refs/heads/main/saehim_1f_lobby.jpg"
   },
   {
     "id": 10,
+    "campus": 2,
     "name": "과학관 1층 라운지",
     "description": "위치: 제2캠퍼스 과학관 1층\n취식: 가능\n콘센트: 없음\n타이핑: 가능",
     "imageUrl": "https://raw.githubusercontent.com/dbalsx/study-place-data/refs/heads/main/science_1f_lounge.png"
   },
   {
     "id": 11,
+    "campus": 1,
     "name": "법학 도서관",
     "description": "위치: 제1캠퍼스 진리관 1층\n취식: 불가\n콘센트: 있음\n타이핑: 가능",
     "imageUrl": "https://raw.githubusercontent.com/dbalsx/study-place-data/refs/heads/main/law_library.jpeg"
   },
   {
     "id": 12,
+    "campus": 1,
     "name": "진리관 로비",
     "description": "위치: 제1캠퍼스 진리관 1층\n취식: 가능\n콘센트: 없음\n타이핑: 가능",
     "imageUrl": "https://raw.githubusercontent.com/dbalsx/study-place-data/refs/heads/main/jinri_1f_lobby.png"
   },
   {
     "id": 13,
+    "campus": 1,
     "name": "순헌관 지하식당",
     "description": "위치: 제1캠퍼스 순헌관 지하 1층\n취식: 가능\n콘센트: 있음\n타이핑: 가능",
     "imageUrl": "https://raw.githubusercontent.com/dbalsx/study-place-data/refs/heads/main/sunheon_b1_cafeteria.jpg"
