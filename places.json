@@ -2,43 +2,43 @@
   {
     "id": 1,
     "name": "중앙도서관",
-    "description": "공강에 혼자 책을 읽거나 과제를 할 때 들르는 장소"
-    "imageUrl": "https://raw.githubusercontent.com/dbalsx/study-place-data/main/library.jpg"
+    "description": "공강에 혼자 책을 읽거나 과제를 할 때 들르는 장소",
+    "imageUrl": "https://raw.githubusercontent.com/dbalsx/study-place-data/refs/heads/main/library.jpeg"
   },
   {
     "id": 2,
     "name": "행정관 다목적홀",
-    "description": "넓은 좌석과 곳곳에 마련된 콘센트로 쉬거나 과제하기 좋은 장소. 간단한 음식도 취식 가능."
+    "description": "넓은 좌석과 곳곳에 마련된 콘센트로 쉬거나 과제하기 좋은 장소. 간단한 음식도 취식 가능.",
     "imageUrl": "https://raw.githubusercontent.com/dbalsx/study-place-data/refs/heads/main/multipurpose_hall.jpeg"
   },
   {
-  "id": 3,
-  "name": "정순옥 라운지",
-  "description": "공강에 앉아서 강의 노트를 정리할 장소"
-  "imageUrl": "https://raw.githubusercontent.com/dbalsx/study-place-data/refs/heads/main/chungsoonock_lounge.png"
+    "id": 3,
+    "name": "정순옥 라운지",
+    "description": "공강에 앉아서 강의 노트를 정리할 장소",
+    "imageUrl": "https://raw.githubusercontent.com/dbalsx/study-place-data/refs/heads/main/chungsoonock_lounge.png"
+  },
+  {
+    "id": 7,
+    "name": "순헌관 1층 라운지",
+    "description": "다음 수업 전 짧은 시간에 예습하거나 복습할 장소",
+    "imageUrl": "https://raw.githubusercontent.com/dbalsx/study-place-data/refs/heads/main/sonhyun_lobby.png"
   },
   {
     "id": 4,
     "name": "학과 실습실",
-    "description": "수업에서 배운 내용을 복습하고 실습 과제를 할 장소"
-    "imageUrl": "https://raw.githubusercontent.com/dbalsx/study-place-data/refs/heads/main/sonhyun_lobby.png"
+    "description": "수업에서 배운 내용을 복습하고 실습 과제를 할 장소",
+    "imageUrl": "https://raw.githubusercontent.com/dbalsx/study-place-data/refs/heads/main/practice_room.png"
   },
   {
     "id": 5,
     "name": "명신관 코딩라운지",
-    "description": "공강에 노트북을 펼쳐 코딩 과제를 이어갈 장소"
-    "imageUrl": "https://raw.githubusercontent.com/dbalsx/study-place-data/refs/heads/main/practice_room.png"
+    "description": "공강에 노트북을 펼쳐 코딩 과제를 이어갈 장소",
+    "imageUrl": "https://raw.githubusercontent.com/dbalsx/study-place-data/refs/heads/main/coding_lounge.png"
   },
   {
     "id": 6,
     "name": "프라임관 B1 로비",
-    "description": "다음 수업에 들어가기 전 강의 노트를 가볍게 훑어볼 장소"
-    "imageUrl": "https://raw.githubusercontent.com/dbalsx/study-place-data/refs/heads/main/coding_lounge.png"
-  }
-  {
-  "id": 7,
-  "name": "순헌관 1층 라운지",
-  "description": "다음 수업 전 짧은 시간에 예습하거나 복습할 장소"
-  "imageUrl": "https://raw.githubusercontent.com/dbalsx/study-place-data/refs/heads/main/prime_lobby.jpeg"
+    "description": "다음 수업에 들어가기 전 강의 노트를 가볍게 훑어볼 장소",
+    "imageUrl": "https://raw.githubusercontent.com/dbalsx/study-place-data/refs/heads/main/prime_lobby.jpeg"
   }
 ]
